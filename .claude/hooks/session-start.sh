@@ -14,3 +14,5 @@ _R="$HOME/.claude/plugins/marketplaces/thedotmack/plugin"
 node "$_R/plugin/scripts/smart-install.js"
 node "$_R/plugin/scripts/bun-runner.js" "$_R/plugin/scripts/worker-service.cjs" start
 node "$_R/plugin/scripts/bun-runner.js" "$_R/plugin/scripts/worker-service.cjs" hook claude-code context
+
+cd /home/user/new-project && npm install
